@@ -1,0 +1,13 @@
+voce,valore,unita,descrizione
+capacita_grande,1800,litri,"Capacità dell'autocarro da 7,5 t (scenario con un veicolo)"
+capacita_piccolo,1000,litri,"Capacità di ciascun furgone da 3,5 t (scenario con due veicoli)"
+noleggio_grande,75.90,euro al giorno,"Noleggio dell'autocarro con contratto mensile, IVA esclusa"
+noleggio_piccolo,68.10,euro al giorno,"Noleggio di un furgone con contratto mensile, IVA esclusa"
+consumo_grande,18,litri ogni 100 km,Consumo di gasolio dell'autocarro con il gruppo frigorifero acceso
+consumo_piccolo,11,litri ogni 100 km,Consumo di gasolio del furgone con il gruppo frigorifero acceso
+prezzo_gasolio,2.21,euro al litro,"Prezzo medio self del gasolio in Italia"
+usura_grande,0.10,euro al km,"Pneumatici, manutenzione e usura dell'autocarro"
+usura_piccolo,0.06,euro al km,"Pneumatici, manutenzione e usura del furgone"
+costo_autista,24,euro all'ora,"Costo aziendale orario di un autista"
+tempo_scarico,15,minuti per cliente,Tempo di sosta per scaricare la merce da ogni cliente
+durata_massima,240,minuti,Durata massima di un giro: il latte fresco va consegnato entro la mattina

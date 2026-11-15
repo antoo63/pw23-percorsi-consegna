@@ -1,0 +1,7 @@
+id,nome,ruolo,cliente,litri,lat,lon
+D,Via Filadelfia 220 Torino,deposito,Stabilimento della Centrale del Latte di Torino,0,45.0418,7.6457
+M,Moncalieri,cliente,Supermercato,420,45.0003,7.6825
+C,Collegno,cliente,Supermercato,380,45.0776,7.5722
+V,Venaria Reale,cliente,Punto vendita con bar,300,45.1268,7.6311
+S,Settimo Torinese,cliente,Supermercato,350,45.1373,7.7650
+P,Pino Torinese,cliente,Latteria,150,45.0420,7.7780

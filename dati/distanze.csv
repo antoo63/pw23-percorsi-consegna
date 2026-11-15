@@ -1,0 +1,16 @@
+origine,destinazione,km,minuti
+Via Filadelfia 220 Torino,Moncalieri,7.5,14
+Via Filadelfia 220 Torino,Collegno,7.3,14
+Via Filadelfia 220 Torino,Venaria Reale,14.5,22
+Via Filadelfia 220 Torino,Settimo Torinese,28.5,31
+Via Filadelfia 220 Torino,Pino Torinese,15.6,33
+Moncalieri,Collegno,24.9,22
+Moncalieri,Venaria Reale,34.3,26
+Moncalieri,Settimo Torinese,48.3,35
+Moncalieri,Pino Torinese,15.7,24
+Collegno,Venaria Reale,12.1,16
+Collegno,Settimo Torinese,26.1,25
+Collegno,Pino Torinese,32.7,35
+Venaria Reale,Settimo Torinese,18.0,18
+Venaria Reale,Pino Torinese,24.6,28
+Settimo Torinese,Pino Torinese,18.1,26
