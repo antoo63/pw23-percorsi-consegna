@@ -26,7 +26,7 @@ l'esercizio, non dati reali dell'azienda.
 La pagina è pubblicata su GitHub Pages:
 https://antoo63.github.io/pw23-percorsi-consegna/sito/
 
-In alternativa si può aprire il file `sito/index.html` scaricato dal repository.
+In alternativa si può aprire il file `sito/index.html`, nella stessa cartella di `stile.css`, scaricati dal repository.
 
 ## Requisiti
 
