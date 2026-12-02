@@ -26,11 +26,15 @@ l'esercizio, non dati reali dell'azienda.
 La pagina è pubblicata su GitHub Pages:
 https://antoo63.github.io/pw23-percorsi-consegna/sito/
 
-In alternativa si può aprire il file `sito/index.html`, nella stessa cartella di `stile.css`, scaricati dal repository.
+In alternativa si può scaricare il repository e aprire il file `sito/index.html` con un browser.
 
 ## Requisiti
 
-Il progetto è stato sviluppato e provato con Python 3.13. Il programma usa solo la libreria standard.
+Python 3 (provato con la versione 3.13) e le librerie networkx e matplotlib:
+
+```
+pip install -r requirements.txt
+```
 
 ## Come eseguirlo
 
@@ -41,14 +45,16 @@ python calcola.py
 ```
 
 Il programma stampa a video i percorsi ottimi dei due scenari, l'esito della verifica dei
-vincoli e il costo giornaliero, scrive i file della cartella `risultati/` e genera la pagina `sito/index.html`.
+vincoli e il costo giornaliero, scrive i file della cartella `risultati/`, disegna i grafi e i grafici in
+`sito/img/` e genera la pagina `sito/index.html`.
 
 ## File del progetto
 
 | File | Contenuto |
 |---|---|
 | `percorsi.py` | lettura dei dati, enumerazione dei percorsi, verifica dei vincoli e calcolo dei costi |
-| `calcola.py` | esecuzione dei due scenari, confronto economico, file dei risultati e pagina HTML |
+| `calcola.py` | esecuzione dei due scenari, confronto economico, grafici e pagina HTML |
+| `requirements.txt` | librerie da installare |
 | `dati/localita.csv` | deposito e clienti: nome, tipo di cliente, litri da consegnare, coordinate approssimative per il disegno |
 | `dati/distanze.csv` | distanze in km e tempi in minuti tra ogni coppia di località (Google Maps) |
 | `dati/parametri.csv` | capacità dei veicoli, prezzi unitari e vincoli, con unità di misura e descrizione |
@@ -56,6 +62,7 @@ vincoli e il costo giornaliero, scrive i file della cartella `risultati/` e gene
 | `risultati/costi.csv` | voci di costo dei due scenari |
 | `risultati/sensibilita.csv` | costo dei due scenari al variare di ogni prezzo unitario |
 | `sito/index.html`, `sito/stile.css` | pagina dei risultati e relativo foglio di stile |
+| `sito/img/` | grafo completo, percorsi ottimi e grafici dei costi (networkx e matplotlib) |
 
 ## Come modificare i dati
 
