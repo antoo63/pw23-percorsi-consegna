@@ -18,8 +18,8 @@ Le due soluzioni ottime vengono confrontate economicamente, anche al variare dei
 unitari, e presentate in una pagina HTML.
 
 Le distanze e i tempi sono quelli stradali rilevati con Google Maps. I prezzi (gasolio, autisti,
-noleggio) sono aggiornati a novembre 2026. Clienti, quantità e veicoli sono stime costruite per
-l'esercizio, non dati reali dell'azienda.
+noleggio) sono aggiornati a novembre 2026. Clienti, quantità, veicoli, consumi e usura sono stime
+costruite per l'esercizio, non dati reali dell'azienda.
 
 ## Pagina dei risultati
 
@@ -86,10 +86,10 @@ Dopo ogni modifica va rilanciato `python calcola.py`.
 ## Fonti
 
 - Centrale del Latte di Torino & C., [presentazione agli analisti, Star Conference 2013](https://centralelatteitalia.com/wp-content/uploads/2016/07/analyst_presentation_star2013.pdf): storia, canali di vendita e punti vendita serviti.
-- Beverfood, [scheda di Centrale del Latte d'Italia](https://www.beverfood.com/caseificio/centrale-del-latte-d-italia.html): prodotti dello stabilimento di Torino.
+- Beverfood, [scheda di Centrale del Latte d'Italia](https://www.beverfood.com/caseificio/centrale-del-latte-d-italia.html): prodotti dello stabilimento di Torino e prodotti di terzi venduti con i marchi dell'azienda.
 - Alimentando, [relazione finanziaria al 30 giugno 2025](https://www.alimentando.info/centrale-del-latte-ditalia-ha-approvato-la-relazione-finanziaria-al-30-giugno-fatturato-e-margini-in-aumento/), 9 settembre 2025: ricavi per canale.
 - Comunicaffè, [risultati del primo trimestre 2026](https://www.comunicaffe.it/centrale-del-latte-italia-risultati-primo-trimestre-2026/), 14 maggio 2026: posizione di mercato.
-- Borsa Italiana (Teleborsa), [utile netto e Ebit in calo per maggiori costi di distribuzione](https://www.borsaitaliana.it/borsa/notizie/teleborsa/finanza/centrale-del-latte-d-italia-utile-netto-e-ebit-in-calo-per-maggiori-costi-di-distribuzione-9_2026-05-14_TLB.html), 14 maggio 2026.
+- Teleborsa, [utile netto e Ebit in calo per maggiori costi di distribuzione](https://www.teleborsa.it/News/2026/05/14/centrale-del-latte-d-italia-utile-netto-e-ebit-in-calo-per-maggiori-costi-di-distribuzione-9.html), 14 maggio 2026: risultati del primo trimestre 2026.
 - Teleborsa (dati MIMIT), [prezzo medio self del gasolio al 13 novembre 2026](https://www.teleborsa.it/News/2026/11/13/carburanti-prezzo-medio-self-benzina-scende-a-1-969-euro-e-gasolio-2-213-euro-41.html): 2,213 €/litro.
 - [CCNL Logistica, trasporto merci e spedizione, tabelle retributive 2026](https://www.contrattotrasporti.it/tabelle-retributive/): minimo mensile dell'autista B3.
 - Narder, [tariffe dei noleggi mensili](https://www.narder.it/noleggio/noleggi-mensili.php): furgone frigo e autocarro con cella frigo, fascia 220 km al giorno.
