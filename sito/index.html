@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="it">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Percorsi di consegna del latte fresco</title>
+		<link rel="stylesheet" href="stile.css">
+	</head>
+	<body>
+		<header>
+			<h1>Percorsi di consegna del latte fresco</h1>
+			<p>Un autocarro o due furgoni per un giro di consegne con partenza da Torino</p>
+		</header>
+		<main>
+			<section>
+				<h2>Il contesto</h2>
+				<p><b>L'impresa.</b> La Centrale del Latte di Torino opera dal 1950 e oggi fa parte di Centrale del
+				Latte d'Italia, terzo operatore italiano del latte fresco e a lunga durata. Nello stabilimento di via
+				Filadelfia 220 produce latte fresco e a lunga conservazione, yogurt e latti fermentati; con i suoi
+				marchi vende anche uova, formaggi, pasta e dessert prodotti da altre aziende.</p>
+				<p><b>La clientela.</b> Vende alla grande distribuzione, che è il primo canale (108,6 milioni di euro
+				nel primo semestre 2025), ai negozi tradizionali e alle latterie, e alla ristorazione. Nel 2012
+				serviva ogni giorno circa 1.250 punti vendita della grande distribuzione e 8.000 negozi tradizionali.</p>
+				<p><b>La logistica.</b> Il latte fresco dura pochi giorni e viaggia refrigerato, quindi i punti vendita
+				vanno riforniti ogni giorno. Nel primo trimestre 2026 utile netto ed Ebit del gruppo sono calati per
+				l'aumento delle spese di vendita e distribuzione.</p>
+				<p><b>Il caso di studio.</b> Un giro dallo stabilimento a cinque punti vendita in comuni confinanti
+				con Torino. Distanze e tempi sono presi da Google Maps; gasolio, costo degli autisti e noleggi sono
+				prezzi di novembre 2026; clienti, quantità, veicoli, consumi e usura sono stime, perché l'azienda non
+				li pubblica.</p>
+			</section>
+
+			<section>
+				<h2>I dati</h2>
+				<h3>Deposito e clienti</h3>
+				<table>
+					<tr><th>Sigla</th><th>Località</th><th>Cliente</th><th>Litri</th></tr>
+					<tr><td>D</td><td>Via Filadelfia 220 Torino</td><td>Stabilimento della Centrale del Latte di Torino</td><td>-</td></tr>
+					<tr><td>M</td><td>Moncalieri</td><td>Supermercato</td><td>420</td></tr>
+					<tr><td>C</td><td>Collegno</td><td>Supermercato</td><td>380</td></tr>
+					<tr><td>V</td><td>Venaria Reale</td><td>Punto vendita con bar</td><td>300</td></tr>
+					<tr><td>S</td><td>Settimo Torinese</td><td>Supermercato</td><td>350</td></tr>
+					<tr><td>P</td><td>Pino Torinese</td><td>Latteria</td><td>150</td></tr>
+				</table>
+				<p>In tutto 1.600 litri: un furgone ne porta 1.000 e
+				da solo non basta, l'autocarro ne porta 1.800.</p>
+				<h3>Distanze e tempi stradali</h3>
+				<table>
+					<tr><th>km / minuti</th><th>D</th><th>M</th><th>C</th><th>V</th><th>S</th><th>P</th></tr>
+					<tr><td>D</td><td>-</td><td>7,5 / 14</td><td>7,3 / 14</td><td>14,5 / 22</td><td>28,5 / 31</td><td>15,6 / 33</td></tr>
+					<tr><td>M</td><td>7,5 / 14</td><td>-</td><td>24,9 / 22</td><td>34,3 / 26</td><td>48,3 / 35</td><td>15,7 / 24</td></tr>
+					<tr><td>C</td><td>7,3 / 14</td><td>24,9 / 22</td><td>-</td><td>12,1 / 16</td><td>26,1 / 25</td><td>32,7 / 35</td></tr>
+					<tr><td>V</td><td>14,5 / 22</td><td>34,3 / 26</td><td>12,1 / 16</td><td>-</td><td>18,0 / 18</td><td>24,6 / 28</td></tr>
+					<tr><td>S</td><td>28,5 / 31</td><td>48,3 / 35</td><td>26,1 / 25</td><td>18,0 / 18</td><td>-</td><td>18,1 / 26</td></tr>
+					<tr><td>P</td><td>15,6 / 33</td><td>15,7 / 24</td><td>32,7 / 35</td><td>24,6 / 28</td><td>18,1 / 26</td><td>-</td></tr>
+				</table>
+				<h3>Parametri di costo e vincoli</h3>
+				<table>
+					<tr><th>Voce</th><th>Valore</th><th>Unità</th></tr>
+					<tr><td>Capacità dell'autocarro da 7,5 t (scenario con un veicolo)</td><td>1800</td><td>litri</td></tr>
+					<tr><td>Capacità di ciascun furgone da 3,5 t (scenario con due veicoli)</td><td>1000</td><td>litri</td></tr>
+					<tr><td>Noleggio dell'autocarro con contratto mensile, IVA esclusa</td><td>75,90</td><td>euro al giorno</td></tr>
+					<tr><td>Noleggio di un furgone con contratto mensile, IVA esclusa</td><td>68,10</td><td>euro al giorno</td></tr>
+					<tr><td>Consumo di gasolio dell'autocarro con il gruppo frigorifero acceso</td><td>18</td><td>litri ogni 100 km</td></tr>
+					<tr><td>Consumo di gasolio del furgone con il gruppo frigorifero acceso</td><td>11</td><td>litri ogni 100 km</td></tr>
+					<tr><td>Prezzo medio self del gasolio in Italia</td><td>2,21</td><td>euro al litro</td></tr>
+					<tr><td>Pneumatici, manutenzione e usura dell'autocarro</td><td>0,10</td><td>euro al km</td></tr>
+					<tr><td>Pneumatici, manutenzione e usura del furgone</td><td>0,06</td><td>euro al km</td></tr>
+					<tr><td>Costo aziendale orario di un autista</td><td>24</td><td>euro all'ora</td></tr>
+					<tr><td>Tempo di sosta per scaricare la merce da ogni cliente</td><td>15</td><td>minuti per cliente</td></tr>
+					<tr><td>Durata massima di un giro: il latte fresco va consegnato entro la mattina</td><td>240</td><td>minuti</td></tr>
+				</table>
+			</section>
+
+			<section>
+				<h2>Il modello</h2>
+				<p>Il problema è un grafo completo: i nodi sono il deposito e i clienti, ogni coppia è collegata da un
+				arco pesato con i chilometri e i minuti. Sei nodi e quindici archi. Le sigle sono quelle della tabella
+				dei clienti.</p>
+				<img src="img/grafo.png" alt="Grafo completo con le distanze in km">
+				<p><b>Un autocarro: problema del commesso viaggiatore (TSP).</b> Un solo giro che parte dal deposito,
+				passa una volta da ogni cliente e torna indietro facendo meno strada possibile.</p>
+				<p><b>Due furgoni: problema di instradamento dei veicoli (VRP) con capacità.</b> I clienti vanno divisi
+				tra due furgoni uguali, ognuno fa il suo giro e non può caricare più della sua capacità.</p>
+				<p><b>Vincoli:</b> ogni cliente servito una volta, ogni giro parte e torna al deposito, carico entro
+				la capacità e giro entro 240 minuti con le soste, perché il latte va
+				consegnato entro la mattina.</p>
+				<p><b>Enumerazione completa.</b> Il programma genera tutte le soluzioni, scarta quelle che violano un
+				vincolo e tiene quella con meno km. Con l'autocarro sono 120
+				(ammissibili 112), con i due furgoni 720 (ammissibili
+				144).</p>
+			</section>
+
+			<section>
+				<h2>Le soluzioni ottime</h2>
+				<img src="img/soluzioni.png" alt="Percorsi ottimi dei due scenari">
+				<table>
+					<tr><th>Veicolo</th><th>Percorso</th><th>Km</th><th>Minuti di guida</th><th>Durata con le soste</th><th>Litri</th></tr>
+					<tr><td>Autocarro</td><td>Deposito -> Moncalieri -> Pino Torinese -> Settimo Torinese -> Venaria Reale -> Collegno -> Deposito</td><td>78,7</td><td>112</td><td>187</td><td>1600</td></tr>
+					<tr><td>Furgone 1</td><td>Deposito -> Moncalieri -> Pino Torinese -> Settimo Torinese -> Deposito</td><td>69,8</td><td>95</td><td>140</td><td>920</td></tr>
+					<tr><td>Furgone 2</td><td>Deposito -> Collegno -> Venaria Reale -> Deposito</td><td>33,9</td><td>52</td><td>82</td><td>680</td></tr>
+				</table>
+				<h3>Verifica dei vincoli</h3>
+				<table>
+					<tr><th>Scenario</th><th>Controllo</th><th>Esito</th></tr>
+					<tr><td>Un autocarro</td><td>Ogni cliente è servito una sola volta</td><td>rispettato</td></tr>
+					<tr><td>Un autocarro</td><td>Autocarro: 1600 litri su 1800</td><td>rispettato</td></tr>
+					<tr><td>Un autocarro</td><td>Autocarro: 187 minuti su 240</td><td>rispettato</td></tr>
+					<tr><td>Due furgoni</td><td>Ogni cliente è servito una sola volta</td><td>rispettato</td></tr>
+					<tr><td>Due furgoni</td><td>Furgone 1: 920 litri su 1000</td><td>rispettato</td></tr>
+					<tr><td>Due furgoni</td><td>Furgone 1: 140 minuti su 240</td><td>rispettato</td></tr>
+					<tr><td>Due furgoni</td><td>Furgone 2: 680 litri su 1000</td><td>rispettato</td></tr>
+					<tr><td>Due furgoni</td><td>Furgone 2: 82 minuti su 240</td><td>rispettato</td></tr>
+				</table>
+			</section>
+
+			<section>
+				<h2>Il confronto economico</h2>
+				<ul>
+					<li><b>Noleggio</b>: costo fisso al giorno per ogni mezzo, quindi con due furgoni si paga due
+					volte.</li>
+					<li><b>Gasolio e usura</b>: dipendono dai chilometri. L'autocarro consuma di più, ma i due furgoni
+					insieme fanno più strada.</li>
+					<li><b>Autisti</b>: costo orario sulla durata del giro con le soste; ogni veicolo ha il suo
+					autista.</li>
+				</ul>
+				<p>Con i prezzi di oggi conviene l'autocarro, con una differenza di 66,55 € al giorno.</p>
+				<table>
+					<tr><th>Voce di costo</th><th>Un autocarro</th><th>Due furgoni</th></tr>
+					<tr><td>Noleggio</td><td>75,90 €</td><td>136,20 €</td></tr>
+					<tr><td>Gasolio</td><td>31,31 €</td><td>25,21 €</td></tr>
+					<tr><td>Usura e manutenzione</td><td>7,87 €</td><td>6,22 €</td></tr>
+					<tr><td>Autisti</td><td>74,80 €</td><td>88,80 €</td></tr>
+					<tr><td>Totale</td><td>189,88 €</td><td>256,43 €</td></tr>
+				</table>
+			</section>
+
+			<section>
+				<h2>Come cambia la convenienza</h2>
+				<p>Ogni grafico fa variare un solo prezzo e lascia fermi gli altri. Sull'asse verticale c'è il costo di
+				una giornata di consegne nei due scenari: dove le linee si incrociano costano uguale.</p>
+				<img src="img/sensibilita.png" alt="Costo dei due scenari al variare dei prezzi">
+				<ul>
+					<li><b>Prezzo del gasolio</b>: pareggio solo a 26,33 €/litro, un valore irrealistico.</li>
+					<li><b>Costo orario di un autista</b>: nessun pareggio, conviene sempre l'autocarro.</li>
+					<li><b>Noleggio dell'autocarro</b>: pareggio a 142 €/giorno: sotto conviene l'autocarro, sopra convengono i due furgoni.</li>
+					<li><b>Noleggio di un furgone</b>: pareggio a 35 €/giorno: sotto convengono i due furgoni, sopra conviene l'autocarro.</li>
+				</ul>
+			</section>
+
+			<section>
+				<h2>Ipotesi e limiti</h2>
+				<ul>
+					<li>Distanze uguali all'andata e al ritorno.</li>
+					<li>Tempi di Google Maps per un'auto: un autocarro è un po' più lento.</li>
+					<li>Quantità, capacità, consumi e usura sono stime.</li>
+				</ul>
+			</section>
+
+			<section>
+				<h2>Fonti</h2>
+				<ul>
+					<li><a href="https://centralelatteitalia.com/wp-content/uploads/2016/07/analyst_presentation_star2013.pdf">Centrale del Latte di Torino, presentazione Star Conference 2013</a></li>
+					<li><a href="https://www.beverfood.com/caseificio/centrale-del-latte-d-italia.html">Beverfood, scheda di Centrale del Latte d'Italia</a></li>
+					<li><a href="https://www.alimentando.info/centrale-del-latte-ditalia-ha-approvato-la-relazione-finanziaria-al-30-giugno-fatturato-e-margini-in-aumento/">Alimentando, relazione finanziaria al 30 giugno 2025</a></li>
+					<li><a href="https://www.comunicaffe.it/centrale-del-latte-italia-risultati-primo-trimestre-2026/">Comunicaffè, risultati del primo trimestre 2026</a></li>
+					<li><a href="https://www.teleborsa.it/News/2026/05/14/centrale-del-latte-d-italia-utile-netto-e-ebit-in-calo-per-maggiori-costi-di-distribuzione-9.html">Teleborsa, utile netto e Ebit in calo per maggiori costi di distribuzione (14 maggio 2026)</a></li>
+					<li><a href="https://www.teleborsa.it/News/2026/11/13/carburanti-prezzo-medio-self-benzina-scende-a-1-969-euro-e-gasolio-2-213-euro-41.html">Teleborsa (dati MIMIT), prezzo medio self del gasolio al 13 novembre 2026</a></li>
+					<li><a href="https://www.contrattotrasporti.it/tabelle-retributive/">CCNL Logistica, trasporto merci e spedizione, tabelle retributive 2026</a></li>
+					<li><a href="https://www.narder.it/noleggio/noleggi-mensili.php">Narder, tariffe dei noleggi mensili di furgoni e autocarri frigo</a></li>
+					<li>Google Maps, distanze e tempi in auto</li>
+				</ul>
+			</section>
+		</main>
+		<footer>Project Work PW 23, Corso di Laurea L-31</footer>
+	</body>
+</html>

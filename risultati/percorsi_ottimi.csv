@@ -1,0 +1,4 @@
+﻿scenario,veicolo,percorso,km,minuti_guida,durata_minuti,litri
+Un autocarro,Autocarro,Deposito -> Moncalieri -> Pino Torinese -> Settimo Torinese -> Venaria Reale -> Collegno -> Deposito,78.7,112,187,1600
+Due furgoni,Furgone 1,Deposito -> Moncalieri -> Pino Torinese -> Settimo Torinese -> Deposito,69.8,95,140,920
+Due furgoni,Furgone 2,Deposito -> Collegno -> Venaria Reale -> Deposito,33.9,52,82,680
